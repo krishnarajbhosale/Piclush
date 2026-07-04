@@ -1,0 +1,19 @@
+node_modules
+dist
+dist-ssr
+*.local
+
+.DS_Store
+*.log
+npm-debug.log*
+
+.env
+.env.*
+!.env.example
+
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# local editor/agent settings
+.claude/
